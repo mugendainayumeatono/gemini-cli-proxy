@@ -201,5 +201,4 @@ cython_debug/
 .gemini/
 
 # Runtime audit logs
-logs/*.jsonl
-audit.jsonl
+logs/

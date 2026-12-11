@@ -11,3 +11,5 @@ tests
 README_zh.md
 LICENSE
 .python-version
+.gemini
+logs
